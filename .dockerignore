@@ -1,0 +1,23 @@
+node_modules
+.next
+.vscode
+.git
+.gitignore
+.env
+.env.local
+.env.*
+Dockerfile
+npm-debug.log
+pnpm-lock.yaml
+yarn.lock
+logs
+dist
+coverage
+.DS_Store
+
+# exclude local IDE files
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
